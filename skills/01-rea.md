@@ -42,7 +42,7 @@ Só para software que é seu ou que você tem autorizaçêo para examinar (pesqu
 
 ## No ARCKHÉ
 
-[Guia completo do REA no ARCKHÉ (testes de verdade, vídeos)](https://linnoff88-dev.github.io/arckhe-/guia/)
+[Guia completo do REA no ARCKHÉ (testes de verdade, vídeos)](https://linnoff88-dev.github.io/arckhe-skills15/guia/)
 
 ---
 

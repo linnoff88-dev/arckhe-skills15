@@ -1,26 +1,27 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>skills15 — las 15 skills para Claude que valen la pena</title>
 <meta name="description" content="Las 15 skills para Claude Code que valen la pena: el problema que resuelve cada una, cómo funciona, un ejemplo, el comando de instalación y el enlace al proyecto original.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-skills15/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-skills15/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-skills15/guia/es/">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-skills15/guia/assets/../capa/capa.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#fde68a; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#AA85B1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#854d0e; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -51,7 +52,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -85,7 +86,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -144,17 +145,17 @@
     
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Tema" title="Tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/skills15" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-skills15" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 <header class="hero" id="top"><div class="glow"></div><div class="wrap">
   <div><span class="chip">Catálogo · 15 skills para Claude</span><h1>Las 15 skills que <span class="amb">valen la pena</span></h1><p class="lead">Hay más de un millón de skills. Estas 15 resuelven problemas reales: gastar menos límite, respuestas directas, dibujar diagramas, hacer videos, programar con método y ver por dentro cualquier app.</p>
-  <div class="cta"><a class="btn" href="#indice">Ver las 15</a><a class="btn ghost" href="https://github.com/linnoff88-dev/skills15" target="_blank" rel="noopener">Ver en GitHub</a></div></div>
-  <figure><img src="../assets/banner-es.jpg" alt="Las 15 mejores skills"></figure>
+  <div class="cta"><a class="btn" href="#indice">Ver las 15</a><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-skills15" target="_blank" rel="noopener">Ver en GitHub</a></div></div>
+  <figure><img src="../assets/../capa/capa.png" alt="Las 15 mejores skills"></figure>
 </div></header>
 <section id="resumo" class="resumo"><div class="wrap"><span class="chip">En resumen</span><p>skills15 es un catálogo gratis de las 15 skills para agentes de IA (Claude Code y otros) que más valen la pena hoy. De cada una ves el problema que resuelve, cómo funciona por dentro, el comando oficial de instalación, un ejemplo de pedido y el enlace al proyecto original. Sirve para quien usa Claude y quiere elegir la skill correcta para el dolor de hoy, sin instalarlo todo. No hace falta programar: pega el enlace en Claude Code y pídele que la instale.</p></div></section>
 <section id="oque"><div class="wrap"><span class="chip">Qué es</span><h2>Un mapa, no una pila de skills</h2><p class="sub">Este repositorio no copia el código de nadie: apunta al proyecto original y explica, en lenguaje simple, cuándo vale la pena cada skill.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Las 15 mejores skills" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Las 15 mejores skills" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3"><div class="card"><h3>🎯 Un dolor, una skill</h3><p>Cada ficha empieza por el problema. Encuentras tu dolor y llegas a la skill.</p></div><div class="card"><h3>🔗 Siempre la fuente</h3><p>Enlace al repositorio original, estrellas contadas el 18/10/2026 y la licencia de cada uno.</p></div><div class="card"><h3>⚠️ Con los cuidados</h3><p>Avisos honestos: qué no es oficial, qué número es solo del autor y qué puede romperse.</p></div></div></div></section>
 <section id="indice"><div class="wrap"><span class="chip">Las 15</span><h2>De la 15.ª a la 1.ª</h2><p class="sub">Haz clic para ir a la ficha. Es una cuenta regresiva: la mejor queda al final.</p><div class="idx"><a href="#s15"><b>#15</b>NotebookLM<small>ahorro de tokens</small></a><a href="#s14"><b>#14</b>I Have ADHD<small>respuestas</small></a><a href="#s13"><b>#13</b>Billion Context<small>ahorro de tokens</small></a><a href="#s12"><b>#12</b>Find Skills<small>descubrimiento</small></a><a href="#s11"><b>#11</b>De-AI Writing<small>escritura</small></a><a href="#s10"><b>#10</b>Archify<small>diagramas</small></a><a href="#s9"><b>#9</b>NanoClaw<small>asistente</small></a><a href="#s8"><b>#8</b>CLAUDE.md do Karpathy<small>reglas</small></a><a href="#s7"><b>#7</b>HyperFrames<small>vídeo</small></a><a href="#s6"><b>#6</b>Skills do Matt Pocock<small>código</small></a><a href="#s5"><b>#5</b>Career Ops<small>carrera profesional</small></a><a href="#s4"><b>#4</b>Graphify<small>conocimiento</small></a><a href="#s3"><b>#3</b>AI Website Cloner<small>web</small></a><a href="#s2"><b>#2</b>Anatomy<small>visual</small></a><a href="#s1"><b>#1</b>REA (Reverse Engineer Anything)<small>ingeniería inversa</small></a></div></div></section>
 <section id="numeros"><div class="wrap"><span class="chip">En números</span><h2>Estrellas en GitHub</h2><p class="sub">Cuántas estrellas tenía cada proyecto el 18/10/2026 (la #11 es un post de Reddit y queda fuera). Las estrellas miden popularidad, no calidad.</p>
@@ -293,7 +294,7 @@ claude plugin install andrej-karpathy-skills@karpathy-skills</span></pre>
 claude plugin install hyperframes@hyperframes</span></pre>
     <h4>Ejemplo</h4><div class="exq"><p><b>Tú pides:</b> Usando /hyperframes, crea una apertura de 10 segundos para mi producto, con el título apareciendo despacio, vídeo de fondo y música suave.</p><p><b>Recibes:</b> Un archivo MP4 listo, con el título animado, el fondo y la música.</p></div>
     <h4>Cuidado</h4><div class="exq warn"><p>Requiere tener instalados Node.js 22+ y FFmpeg. HeyGen también vende servicios de pago; HyperFrames es abierto y funciona localmente.</p></div>
-    <h4>Referencia</h4><p class="refs"><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener">Proyecto original ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">En ARCKHÉ: explicavideos: el motor de vídeo de ARCKHÉ (usa HyperFrames) ↗</a></p>
+    <h4>Referencia</h4><p class="refs"><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener">Proyecto original ↗</a><a href="https://linnoff88-dev.github.io/arckhe-skills15/guia/" target="_blank" rel="noopener">En ARCKHÉ: explicavideos: el motor de vídeo de ARCKHÉ (usa HyperFrames) ↗</a></p>
   </div>
 </article>
 <article class="sk" id="s6">
@@ -307,7 +308,7 @@ claude plugin install hyperframes@hyperframes</span></pre>
     <h4>Cómo instalar</h4><p>claude plugin install mattpocock-skills@claude-plugins-official → después ejecuta /setup-matt-pocock-skills en el proyecto. También puedes pegar el enlace en Claude Code y decir «instala esto por mí».</p><pre><span class="k">claude plugin install mattpocock-skills@claude-plugins-official</span></pre>
     <h4>Ejemplo</h4><div class="exq"><p><b>Tú pides:</b> /grill-me quiero crear una página de inscripción para mi curso.</p><p><b>Recibes:</b> En vez de ponerse a programar enseguida, Claude te hace una serie de preguntas (quién se inscribe, qué datos pedir, qué ocurre después) hasta dejar el plan cerrado.</p></div>
     <h4>Cuidado</h4><div class="exq warn"><p>Está pensado para quienes programan: la configuración pregunta qué sistema de tareas y etiquetas usas. No lo instales a la vez desde el plugin y skills.sh, porque cada skill aparecerá dos veces.</p></div>
-    <h4>Referencia</h4><p class="refs"><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">Proyecto original ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">En ARCKHÉ: trio-skills: Pocock + Addy + pstack organizados ↗</a></p>
+    <h4>Referencia</h4><p class="refs"><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener">Proyecto original ↗</a><a href="https://linnoff88-dev.github.io/arckhe-skills15/guia/" target="_blank" rel="noopener">En ARCKHÉ: trio-skills: Pocock + Addy + pstack organizados ↗</a></p>
   </div>
 </article>
 <article class="sk" id="s5">
@@ -378,18 +379,18 @@ graphify install</span></pre>
     <h4>Cómo instalar</h4><p>npx rea-agents setup (elige Claude Code, aprueba los cambios y reinicia el agente). También puedes pegar el enlace en Claude Code y decir «instala esto por mí».</p><pre><span class="k">npx rea-agents setup</span></pre>
     <h4>Ejemplo</h4><div class="exq"><p><b>Tú pides:</b> Entiende cómo funciona la búsqueda en la app de Notas, muéstrame las pruebas y construye algo parecido en mi proyecto.</p><p><b>Recibes:</b> Una explicación de cómo funciona la búsqueda por dentro, con los fragmentos y referencias que prueban cada punto, y una versión parecida implementada y probada en tu proyecto.</p></div>
     <h4>Cuidado</h4><div class="exq warn"><p>Solo para software tuyo o que tengas autorización para examinar (investigación, enseñanza o compatibilidad); el README pide un uso legal. Analizar programas nativos puede requerir herramientas como Hopper, Ghidra o IDA, y las versiones comerciales necesitan licencia. Descarga solo de fuentes oficiales (morluto/rea, rea.tools y el paquete npm rea-agents).</p></div>
-    <h4>Referencia</h4><p class="refs"><a href="https://github.com/morluto/rea" target="_blank" rel="noopener">Proyecto original ↗</a><a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">En ARCKHÉ: Guía completa de REA en ARCKHÉ (pruebas reales, vídeos) ↗</a></p>
+    <h4>Referencia</h4><p class="refs"><a href="https://github.com/morluto/rea" target="_blank" rel="noopener">Proyecto original ↗</a><a href="https://linnoff88-dev.github.io/arckhe-skills15/guia/" target="_blank" rel="noopener">En ARCKHÉ: Guía completa de REA en ARCKHÉ (pruebas reales, vídeos) ↗</a></p>
   </div>
 </article>
 </div></section>
-<section id="guia"><div class="wrap"><span class="chip">Instalar</span><h2>Una forma para todas</h2><p class="sub">Funciona con cualquiera de las 15.</p><div class="step"><div class="b">1</div><div><h3>Copia el enlace y pide</h3><p>Pega el enlace del repositorio en Claude Code y di: instálame esto. Lee el README y hace el resto.</p></div></div><div class="step"><div class="b">2</div><div><h3>O usa el instalador de este repo</h3><p>Solo muestra los comandos oficiales; los ejecuta únicamente con --executar.</p><pre>git clone https://github.com/linnoff88-dev/skills15.git &amp;&amp; cd skills15
+<section id="guia"><div class="wrap"><span class="chip">Instalar</span><h2>Una forma para todas</h2><p class="sub">Funciona con cualquiera de las 15.</p><div class="step"><div class="b">1</div><div><h3>Copia el enlace y pide</h3><p>Pega el enlace del repositorio en Claude Code y di: instálame esto. Lee el README y hace el resto.</p></div></div><div class="step"><div class="b">2</div><div><h3>O usa el instalador de este repo</h3><p>Solo muestra los comandos oficiales; los ejecuta únicamente con --executar.</p><pre>git clone https://github.com/linnoff88-dev/arckhe-skills15.git &amp;&amp; cd skills15
 ./scripts/instalar.sh          # lista las 15
 ./scripts/instalar.sh 12       # muestra cómo instalar la #12
 ./scripts/instalar.sh 12 --executar</pre></div></div><div class="step"><div class="b">3</div><div><h3>Pruébala en una tarea real</h3><p>Haz la misma tarea con y sin la skill. ¿No mejoró? Desinstálala.</p></div></div></div></section>
 
 <footer><div class="wrap">
   <div class="pill">Claude Code</div><div class="pill">Agent Skills</div><div class="pill">15 skills</div>
-  <p style="margin-top:18px">skills15 · catálogo gratis · textos MIT, cada skill con la licencia de su proyecto original · <a href="https://github.com/linnoff88-dev/skills15">linnoff88-dev/skills15</a> · <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
+  <p style="margin-top:18px">skills15 · catálogo gratis · textos MIT, cada skill con la licencia de su proyecto original · <a href="https://github.com/linnoff88-dev/arckhe-skills15">linnoff88-dev/skills15</a> · <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
 </div></footer>
 <script>
 (function(){var KEY='skills15-theme',b=document.body,t=document.getElementById('themeToggle');

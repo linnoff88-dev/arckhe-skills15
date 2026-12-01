@@ -43,7 +43,7 @@ Exige Node.js 22+ e FFmpeg instalados. A HeyGen também vende serviços pagos; o
 
 ## No ARCKHÉ
 
-[explicavideos: o motor de vídeo do ARCKHÉ (usa HyperFrames)](https://linnoff88-dev.github.io/arckhe-/guia/)
+[explicavideos: o motor de vídeo do ARCKHÉ (usa HyperFrames)](https://linnoff88-dev.github.io/arckhe-skills15/guia/)
 
 ---
 

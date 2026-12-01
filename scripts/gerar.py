@@ -26,9 +26,9 @@ SHELL = {
 }
 # conteúdo próprio do ARCKHÉ sobre a skill
 ARCKHÉ = {
-    "rea": ("Guia completo do REA no ARCKHÉ (testes de verdade, vídeos)", "https://linnoff88-dev.github.io/arckhe-/guia/"),
-    "mattpocock-skills": ("trio-skills: Pocock + Addy + pstack organizados", "https://linnoff88-dev.github.io/arckhe-/guia/"),
-    "hyperframes": ("explicavideos: o motor de vídeo do ARCKHÉ (usa HyperFrames)", "https://linnoff88-dev.github.io/arckhe-/guia/"),
+    "rea": ("Guia completo do REA no ARCKHÉ (testes de verdade, vídeos)", "https://linnoff88-dev.github.io/arckhe-skills15/guia/"),
+    "mattpocock-skills": ("trio-skills: Pocock + Addy + pstack organizados", "https://linnoff88-dev.github.io/arckhe-skills15/guia/"),
+    "hyperframes": ("explicavideos: o motor de vídeo do ARCKHÉ (usa HyperFrames)", "https://linnoff88-dev.github.io/arckhe-skills15/guia/"),
 }
 
 

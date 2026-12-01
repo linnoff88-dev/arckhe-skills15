@@ -42,7 +42,7 @@ Feito para quem programa: o setup pergunta qual sistema de tarefas e etiquetas v
 
 ## No ARCKHÉ
 
-[trio-skills: Pocock + Addy + pstack organizados](https://linnoff88-dev.github.io/arckhe-/guia/)
+[trio-skills: Pocock + Addy + pstack organizados](https://linnoff88-dev.github.io/arckhe-skills15/guia/)
 
 ---
 

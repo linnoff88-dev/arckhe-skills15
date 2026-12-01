@@ -5,13 +5,13 @@ import html, json, os, re
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TPL = os.path.expanduser("~/.claude/skills/projetos-landing-guia/assets/template.html")
-REPO = "https://github.com/linnoff88-dev/skills15"
-BASE = "https://linnoff88-dev.github.io/arckhe-/guia/"
+REPO = "https://github.com/linnoff88-dev/arckhe-skills15"
+BASE = "https://linnoff88-dev.github.io/arckhe-skills15/guia/"
 VIDEOS = json.load(open(os.path.join(RAIZ, "videos.json"))) if os.path.exists(os.path.join(RAIZ, "videos.json")) else {}
 
 css = re.search(r"<style>(.*?)</style>", open(TPL).read(), re.S).group(1)
-css = (css.replace("--amb:#E2A23B; --amb2:#f0c070", "--amb:#FACC15; --amb2:#fde68a")
-          .replace("--amb:#b9791d; --amb2:#a16207", "--amb:#a16207; --amb2:#854d0e")
+css = (css.replace("--amb:#6C67BD; --amb2:#AA85B1", "--amb:#FACC15; --amb2:#fde68a")
+          .replace("--amb:#6C67BD; --amb2:#AA85B1", "--amb:#AA85B1; --amb2:#854d0e")
           .replace("rgba(226,162,59,", "rgba(250,204,21,")
           .replace(".chip{display:inline-block;font-size:.72rem", ".chip{display:inline-block;font-size:.75rem"))
 css += """
@@ -70,7 +70,7 @@ T = {
    "ins_chip": "Instalar", "ins_h": "Um jeito para todas", "ins_sub": "Funciona com qualquer uma das 15.",
    "steps": [("Copie o link e peça", "Cole o link do repositório no Claude Code e diga: instale isso para mim. Ele lê o README e faz o resto.", None),
              ("Ou use o instalador deste repo", "Ele só mostra os comandos oficiais; roda apenas com --executar.",
-              "git clone https://github.com/linnoff88-dev/skills15.git && cd skills15\n./scripts/instalar.sh          # lista as 15\n./scripts/instalar.sh 12       # mostra como instalar a #12\n./scripts/instalar.sh 12 --executar"),
+              "git clone https://github.com/linnoff88-dev/arckhe-skills15.git && cd skills15\n./scripts/instalar.sh          # lista as 15\n./scripts/instalar.sh 12       # mostra como instalar a #12\n./scripts/instalar.sh 12 --executar"),
              ("Teste numa tarefa real", "Faça a mesma tarefa com e sem a skill. Nêo melhorou? Desinstale.", None)],
    "vid_chip": "Vídeos", "vid_h": "As 15 explicadas", "vid_sub": "O vídeo completo detalha cada uma; o curto cita as 15 em menos de um minuto.",
    "g_chip": "Em números", "g_h": "Estrelas no GitHub", "g_sub": "Quantas estrelas cada projeto tinha em 18/10/2026 (a #11 é um post do Reddit e fica de fora). Estrela mede popularidade, nêo qualidade.", "g_tab": "Ver como tabela", "g_c1": "Skill", "g_c2": "Estrelas", "g_nota": "Passe o mouse ou toque numa barra para ver o número exato.",
@@ -98,7 +98,7 @@ T = {
    "ins_chip": "Install", "ins_h": "One way for all of them", "ins_sub": "Works with any of the 15.",
    "steps": [("Copy the link and ask", "Paste the repository link into Claude Code and say: install this for me. It reads the README and does the rest.", None),
              ("Or use this repo's installer", "It only shows the official commands; it runs them only with --executar.",
-              "git clone https://github.com/linnoff88-dev/skills15.git && cd skills15\n./scripts/instalar.sh          # lists the 15\n./scripts/instalar.sh 12       # shows how to install #12\n./scripts/instalar.sh 12 --executar"),
+              "git clone https://github.com/linnoff88-dev/arckhe-skills15.git && cd skills15\n./scripts/instalar.sh          # lists the 15\n./scripts/instalar.sh 12       # shows how to install #12\n./scripts/instalar.sh 12 --executar"),
              ("Test it on a real task", "Do the same task with and without the skill. No better? Uninstall it.", None)],
    "vid_chip": "Videos", "vid_h": "The 15 explained (in Portuguese)", "vid_sub": "The full video details each one; the short one names all 15 in under a minute.",
    "g_chip": "By the numbers", "g_h": "GitHub stars", "g_sub": "How many stars each project had on 10/18/2026 (#11 is a Reddit post and is left out). Stars measure popularity, not quality.", "g_tab": "Show as a table", "g_c1": "Skill", "g_c2": "Stars", "g_nota": "Hover or tap a bar to see the exact number.",
@@ -126,7 +126,7 @@ T = {
    "ins_chip": "Instalar", "ins_h": "Una forma para todas", "ins_sub": "Funciona con cualquiera de las 15.",
    "steps": [("Copia el enlace y pide", "Pega el enlace del repositorio en Claude Code y di: instálame esto. Lee el README y hace el resto.", None),
              ("O usa el instalador de este repo", "Solo muestra los comandos oficiales; los ejecuta únicamente con --executar.",
-              "git clone https://github.com/linnoff88-dev/skills15.git && cd skills15\n./scripts/instalar.sh          # lista las 15\n./scripts/instalar.sh 12       # muestra cómo instalar la #12\n./scripts/instalar.sh 12 --executar"),
+              "git clone https://github.com/linnoff88-dev/arckhe-skills15.git && cd skills15\n./scripts/instalar.sh          # lista las 15\n./scripts/instalar.sh 12       # muestra cómo instalar la #12\n./scripts/instalar.sh 12 --executar"),
              ("Pruébala en una tarea real", "Haz la misma tarea con y sin la skill. ¿No mejoró? Desinstálala.", None)],
    "vid_chip": "Videos", "vid_h": "Las 15 explicadas (en portugués)", "vid_sub": "El video completo detalla cada una; el corto nombra las 15 en menos de un minuto.",
    "g_chip": "En números", "g_h": "Estrellas en GitHub", "g_sub": "Cuántas estrellas tenía cada proyecto el 18/10/2026 (la #11 es un post de Reddit y queda fuera). Las estrellas miden popularidad, no calidad.", "g_tab": "Ver como tabla", "g_c1": "Skill", "g_c2": "Estrellas", "g_nota": "Pasa el mouse o toca una barra para ver el número exacto.",
