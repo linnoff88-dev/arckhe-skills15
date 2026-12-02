@@ -232,7 +232,7 @@ def pagina(l):
 <nav><div class="wrap">
   <a class="brand" href="#top"><span class="emoji">🧰</span> skills15</a>
   <span class="sep">|</span>
-  <span class="clubpro"><a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a></span>
+  <span class="clubpro"><a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://ARCKHÉ AI" target="_blank" rel="noopener">PRO</a></span>
   <div class="links">
     <a class="sec" href="#indice">{t["nav"][0]}</a>
     <a class="sec" href="#escolher">{t["nav"][1]}</a>
