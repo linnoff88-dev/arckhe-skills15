@@ -1,6 +1,6 @@
 # skills15 — 15 Claude skills worth your time
 
-[![skills15](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-skills15/guia/en/)
+[![skills15](https://linnoff88-dev.github.io/arckhe-skills15/guia/)](https://linnoff88-dev.github.io/arckhe-skills15/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
