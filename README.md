@@ -72,4 +72,4 @@ Este repositório **não copia** o código das skills: cada uma continua no proj
 - Skills do Matt Pocock (a #6) organizadas com Addy e pstack: https://linnoff88-dev.github.io/arckhe-skills15/guia/
 - HyperFrames (a #7) é o motor dos vídeos do ARCKHÉ AI: https://linnoff88-dev.github.io/arckhe-skills15/guia/
 
-Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-skills15
+Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-skills15/
